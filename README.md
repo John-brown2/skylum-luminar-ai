@@ -75,3 +75,4 @@ The plug-in installs into the shared Skylum plug-in folder during setup and appe
 Luminar AI is developed and published by Skylum Software. Windows, Adobe Photoshop, and Lightroom Classic are trademarks of their respective owners. Version numbers, dates, and feature details listed here describe the releases referenced above and may differ from builds distributed through other channels.
 
 <!-- m:0dcc7c0e37 -->
+
